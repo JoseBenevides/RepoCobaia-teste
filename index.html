@@ -26,24 +26,24 @@
 <h1>Teste de Acessibilidade</h1>
 
 <!-- pular níveis de heading -->
-<h4>Seção que pulou heading</h4>
+<h2>Seção que pulou heading</h2>
 
 <!-- imagem sem alt -->
-<img src="praia.jpg">
+<img src="praia.jpg" alt="Descrição da paisagem da praia">
 
 <!-- imagem com alt vazio indevido -->
-<img src="carro.jpg" alt="">
+<img src="carro.jpg" alt="Foto de um carro vermelho">
 
 <!-- link vazio -->
-<a href="#"></a>
+<a href="#">Texto descritivo do link</a>
 
 <!-- link com texto ruim -->
-<a href="#">clique aqui</a>
+<button type="button" onclick="alert('clicou')">Enviar</button>
 
 <!-- botão sem texto -->
-<button></button>
+<button aria-label="Enviar formulário">Enviar</button>
 
-<!-- div usada como botão -->
+<p style="color: #000; background-color: #fff;">Texto com contraste adequado</p>
 <div class="clickable" onclick="alert('clicou')">
     Enviar
 </div>
@@ -56,13 +56,13 @@ Texto com contraste muito baixo
 <!-- formulário sem label -->
 <form>
 
-<input type="text" placeholder="Nome">
+<label for="nome">Nome</label><input type="text" id="nome" name="nome">
 
-<input type="email" placeholder="Email">
+<label for="email">Email</label><input type="email" id="email" name="email">
 
-<input type="password" placeholder="Senha">
+<label for="senha">Senha</label><input type="password" id="senha" name="senha">
 
-<button>Enviar</button>
+<tr><th>Nome</th><th>Idade</th></tr>
 
 </form>
 
@@ -87,14 +87,14 @@ Texto com contraste muito baixo
 </table>
 
 <br>
-
+<ul><li>Item 1</li><li>Item 2</li></ul>
 <!-- iframe sem title -->
-<iframe src="https://example.com"></iframe>
+<iframe src="https://example.com" title="Conteúdo externo sobre exemplo"></iframe>
 
 <br><br>
 
 <!-- texto como imagem -->
-<img src="botao-comprar.png">
+<img src="botao-comprar.png" alt="Botão Comprar">
 
 <!-- lista incorreta -->
 <ul>
@@ -103,7 +103,7 @@ Texto com contraste muito baixo
 </ul>
 
 <!-- campo obrigatório sem indicação -->
-<input type="text">
+<label for="campo">Campo obrigatório</label><input type="text" id="campo" required>
 
 </body>
 </html>
